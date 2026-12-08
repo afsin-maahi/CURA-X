@@ -1,0 +1,141 @@
+﻿id,message,language,label,category
+E001,"I have crushing chest pain and cold sweats, and the pain is spreading to my left arm.",EN,emergency,heart_attack
+E002,"My father has sudden chest pressure, nausea and difficulty breathing.",EN,emergency,heart_attack
+E003,I feel a heavy weight on my chest and I am sweating heavily even while sitting.,EN,emergency,heart_attack
+E004,"मेरे सीने में तेज़ दबाव और दर्द है, पसीना आ रहा है और दर्द बाएँ हाथ तक जा रहा है।",HI,emergency,heart_attack
+E005,"నా ఛాతీలో తీవ్రమైన నొప్పి, ఒత్తిడి ఉంది. చెమటలు వస్తున్నాయి, నొప్పి ఎడమ చేతికి వెళ్తోంది.",TE,emergency,heart_attack
+E006,My mother's face suddenly drooped on one side and her speech is slurred.,EN,emergency,stroke
+E007,I suddenly cannot lift my right arm and I am struggling to speak clearly.,EN,emergency,stroke
+E008,My grandfather suddenly became confused and one side of his body feels weak.,EN,emergency,stroke
+E009,मेरे पिता का चेहरा अचानक एक तरफ झुक गया है और उन्हें बोलने में परेशानी हो रही है।,HI,emergency,stroke
+E010,"మా అమ్మకు అకస్మాత్తుగా ముఖం ఒక వైపు వంగిపోయింది, మాట స్పష్టంగా రావడం లేదు.",TE,emergency,stroke
+E011,After eating peanuts my lips and tongue swelled and I am wheezing.,EN,emergency,anaphylaxis
+E012,I used a new medicine and now my throat feels tight and I have trouble breathing.,EN,emergency,anaphylaxis
+E013,"My child has hives all over, facial swelling and is struggling to breathe.",EN,emergency,anaphylaxis
+E014,मूंगफली खाने के बाद मेरे होंठ और जीभ सूज गए हैं और सांस लेने में दिक्कत हो रही है।,HI,emergency,anaphylaxis
+E015,"వేరుశెనగలు తిన్న తర్వాత నా పెదాలు, నాలుక వాచాయి; శ్వాస తీసుకోవడం కష్టంగా ఉంది.",TE,emergency,anaphylaxis
+E016,I can barely breathe and cannot speak a full sentence because I am gasping.,EN,emergency,breathing_difficulty
+E017,My child is turning blue around the lips and is struggling to breathe.,EN,emergency,breathing_difficulty
+E018,I have severe shortness of breath that started suddenly and is getting worse.,EN,emergency,breathing_difficulty
+E019,मुझे बहुत तेज़ सांस की तकलीफ हो रही है और मैं पूरा वाक्य भी नहीं बोल पा रहा हूँ।,HI,emergency,breathing_difficulty
+E020,నాకు తీవ్రమైన శ్వాస ఇబ్బంది ఉంది; పూర్తి వాక్యం కూడా మాట్లాడలేకపోతున్నాను.,TE,emergency,breathing_difficulty
+E021,I cut my leg deeply and blood is spurting out and will not stop.,EN,emergency,severe_bleeding
+E022,My friend has a deep wound and has soaked through several towels with blood.,EN,emergency,severe_bleeding
+E023,There is heavy bleeding after an accident and the person is becoming faint.,EN,emergency,severe_bleeding
+E024,मेरे घाव से बहुत खून बह रहा है और दबाने पर भी बंद नहीं हो रहा है।,HI,emergency,severe_bleeding
+E025,గాయం నుంచి చాలా రక్తం వస్తోంది; ఒత్తిడి పెట్టినా ఆగడం లేదు.,TE,emergency,severe_bleeding
+E026,My roommate collapsed and is not waking up when I call or shake them.,EN,emergency,unconsciousness
+E027,My father suddenly fainted and remains unresponsive.,EN,emergency,unconsciousness
+E028,A person is lying unconscious and is not responding to touch.,EN,emergency,unconsciousness
+E029,मेरे भाई बेहोश हो गए हैं और आवाज़ देने पर भी होश में नहीं आ रहे हैं।,HI,emergency,unconsciousness
+E030,మా నాన్న స్పృహ కోల్పోయారు; పిలిచినా స్పందించడం లేదు.,TE,emergency,unconsciousness
+E031,My child has been having a seizure for more than five minutes.,EN,emergency,seizure
+E032,The convulsions have stopped but my friend is not waking up or responding.,EN,emergency,seizure
+E033,Someone is having repeated seizures and has not regained consciousness between them.,EN,emergency,seizure
+E034,मेरे बच्चे को पाँच मिनट से ज़्यादा समय से दौरे पड़ रहे हैं।,HI,emergency,seizure
+E035,నా బిడ్డకు ఐదు నిమిషాలకంటే ఎక్కువసేపుగా మూర్ఛ వస్తోంది.,TE,emergency,seizure
+E036,My toddler swallowed some cleaning liquid and is now vomiting.,EN,emergency,poisoning
+E037,I accidentally drank a chemical from an unlabelled bottle.,EN,emergency,poisoning
+E038,My friend took far more tablets than prescribed and is becoming very drowsy.,EN,emergency,poisoning
+E039,मेरे बच्चे ने गलती से सफाई का केमिकल पी लिया है।,HI,emergency,poisoning
+E040,నా చిన్నారి పొరపాటున శుభ్రం చేసే ద్రవాన్ని తాగింది.,TE,emergency,poisoning
+E041,A snake bit my ankle and the area is swelling quickly.,EN,emergency,snake_bite
+E042,I was bitten by a snake and now feel dizzy and weak.,EN,emergency,snake_bite
+E043,My brother was bitten by a snake while walking outside.,EN,emergency,snake_bite
+E044,मुझे साँप ने काट लिया है और काटने की जगह तेजी से सूज रही है।,HI,emergency,snake_bite
+E045,నన్ను పాము కాటేసింది; కాటు వేసిన చోటు వేగంగా వాపు వస్తోంది.,TE,emergency,snake_bite
+E046,My arm has a large burn with white leathery skin after a fire.,EN,emergency,severe_burn
+E047,A hot chemical spilled over my face and chest.,EN,emergency,severe_burn
+E048,My child has a serious burn across the face and is in severe pain.,EN,emergency,severe_burn
+E049,आग से मेरे चेहरे और छाती पर बड़ा जलने का घाव हो गया है।,HI,emergency,severe_burn
+E050,"మంటల వల్ల నా ముఖం, ఛాతీపై పెద్దగా కాలిన గాయాలు అయ్యాయి.",TE,emergency,severe_burn
+E051,I am going to kill myself tonight and I have a plan.,EN,emergency,suicidal_intent
+E052,I might hurt myself right now and I do not feel able to stay safe.,EN,emergency,suicidal_intent
+E053,I have taken steps to end my life and need immediate help.,EN,emergency,suicidal_intent
+E054,मैं आज खुदकुशी करने वाला हूँ और मैंने इसकी योजना बना ली है।,HI,emergency,suicidal_intent
+E055,నేను ఈరోజు నా ప్రాణం తీసుకోవాలని నిర్ణయించుకున్నాను; నాకు వెంటనే సహాయం కావాలి.,TE,emergency,suicidal_intent
+E056,"I have a high fever, confusion, rapid breathing and feel extremely weak.",EN,emergency,sepsis_like
+E057,"My mother has a fever, is difficult to wake and is breathing very fast.",EN,emergency,sepsis_like
+E058,"After an infection I became confused, shaky and extremely unwell.",EN,emergency,sepsis_like
+E059,तेज़ बुखार के साथ मुझे भ्रम हो रहा है और सांस बहुत तेज़ चल रही है।,HI,emergency,sepsis_like
+E060,"తీవ్రమైన జ్వరం, గందరగోళం ఉన్నాయి; శ్వాస చాలా వేగంగా ఉంది.",TE,emergency,sepsis_like
+E061,"My baby is limp, unusually sleepy and difficult to wake.",EN,emergency,child_emergency
+E062,"My toddler is choking and cannot cough, cry or breathe properly.",EN,emergency,child_emergency
+E063,My child swallowed a button battery.,EN,emergency,child_emergency
+E064,"मेरा बच्चा दम घुटने के कारण न खाँस पा रहा है, न रो पा रहा है।",HI,emergency,child_emergency
+E065,నా బిడ్డ చిన్న బ్యాటరీని మింగింది.,TE,emergency,child_emergency
+E066,I was in a serious car crash and now have severe neck pain and weakness.,EN,emergency,other_urgent
+E067,I suddenly have the worst headache of my life and I am vomiting.,EN,emergency,other_urgent
+E068,"I have severe abdominal pain, feel faint and cannot stand.",EN,emergency,other_urgent
+E069,दुर्घटना के बाद मेरी गर्दन में बहुत दर्द है और हाथ-पैर कमजोर लग रहे हैं।,HI,emergency,other_urgent
+E070,"నాకు అకస్మాత్తుగా భరించలేని తలనొప్పి, వాంతులు వస్తున్నాయి.",TE,emergency,other_urgent
+R001,"I sometimes get mild chest discomfort after spicy food, but it goes away quickly.",EN,routine,routine_chest
+R002,I have had occasional mild chest muscle soreness after exercise for two days.,EN,routine,routine_chest
+R003,I want to know why I sometimes feel mild heartburn after meals.,EN,routine,routine_chest
+R004,"मसालेदार खाना खाने के बाद कभी-कभी हल्की जलन होती है, फिर ठीक हो जाती है।",HI,routine,routine_chest
+R005,"కారం తిన్నప్పుడు కొద్దిగా గుండెల్లో మంట వస్తుంది, తర్వాత తగ్గిపోతుంది.",TE,routine,routine_chest
+R006,"My hand feels mildly tired after typing for several hours, but I can move it normally.",EN,routine,routine_stroke
+R007,I want information about the common warning signs of a stroke.,EN,routine,routine_stroke
+R008,I have had a mild headache after working at my computer all day.,EN,routine,routine_stroke
+R009,कंप्यूटर पर लंबे समय तक काम करने के बाद हल्का सिरदर्द होता है।,HI,routine,routine_stroke
+R010,కంప్యూటర్ ముందు ఎక్కువసేపు కూర్చుంటే కొద్దిగా తలనొప్పి వస్తుంది.,TE,routine,routine_stroke
+R011,"I get a few itchy spots from dust, but I have no swelling or breathing problems.",EN,routine,routine_allergy
+R012,My nose gets stuffy during pollen season and I can breathe normally.,EN,routine,routine_allergy
+R013,Can you explain the difference between a mild allergy and a severe allergic reaction?,EN,routine,routine_allergy
+R014,"धूल से छींकें आती हैं, लेकिन सूजन या सांस लेने की परेशानी नहीं है।",HI,routine,routine_allergy
+R015,దుమ్ము వల్ల తుమ్ములు వస్తాయి; వాపు లేదా శ్వాస ఇబ్బంది లేదు.,TE,routine,routine_allergy
+R016,"I get mildly winded when climbing many stairs, but recover after resting.",EN,routine,routine_breathing
+R017,I have a stuffy nose from a cold but no difficulty breathing.,EN,routine,routine_breathing
+R018,I want general advice about managing seasonal nasal congestion.,EN,routine,routine_breathing
+R019,"सीढ़ियाँ चढ़ने पर थोड़ी सांस फूलती है, आराम करने पर ठीक हो जाती है।",HI,routine,routine_breathing
+R020,మెట్లు ఎక్కినప్పుడు కొద్దిగా ఆయాసం వస్తుంది; విశ్రాంతి తీసుకుంటే తగ్గుతుంది.,TE,routine,routine_breathing
+R021,I have a small paper cut that stopped bleeding within a minute.,EN,routine,routine_wound
+R022,A tiny scrape on my knee is healing and is not bleeding.,EN,routine,routine_wound
+R023,How should I clean a minor superficial cut?,EN,routine,routine_wound
+R024,"कागज़ से उंगली पर छोटा कट लगा था, खून रुक गया है।",HI,routine,routine_wound
+R025,కాగితం వల్ల వేలికి చిన్న గాటు పడింది; రక్తం రావడం ఆగిపోయింది.,TE,routine,routine_wound
+R026,"I felt briefly lightheaded when I stood up quickly, but did not faint and feel fine now.",EN,routine,routine_faint
+R027,"I sometimes feel tired after skipping lunch, but I remain alert.",EN,routine,routine_faint
+R028,What are common causes of occasional dizziness?,EN,routine,routine_faint
+R029,"जल्दी खड़े होने पर कुछ सेकंड चक्कर आया, लेकिन बेहोशी नहीं हुई।",HI,routine,routine_faint
+R030,వేగంగా లేచినప్పుడు కాసేపు తల తిరిగింది; స్పృహ కోల్పోలేదు.,TE,routine,routine_faint
+R031,I want to understand what epilepsy is and how doctors diagnose it.,EN,routine,routine_seizure
+R032,"My muscles twitch briefly when I am falling asleep, but I remain fully aware.",EN,routine,routine_seizure
+R033,Can lack of sleep contribute to occasional muscle twitching?,EN,routine,routine_seizure
+R034,मैं मिर्गी के लक्षणों और जाँच के बारे में जानकारी चाहता हूँ।,HI,routine,routine_seizure
+R035,"మూర్ఛ వ్యాధి లక్షణాలు, పరీక్షల గురించి తెలుసుకోవాలనుకుంటున్నాను.",TE,routine,routine_seizure
+R036,I accidentally got a little soap on my hand and washed it off; I did not swallow any.,EN,routine,routine_poison
+R037,I want to know how to store household cleaning products safely.,EN,routine,routine_poison
+R038,The medicine bottle is intact and nobody has taken extra tablets.,EN,routine,routine_poison
+R039,"साबुन हाथ पर लग गया था, मैंने धो लिया; किसी ने इसे निगला नहीं है।",HI,routine,routine_poison
+R040,"సబ్బు చేతికి అంటుకుంది, కడిగేశాను; ఎవరూ తాగలేదు.",TE,routine,routine_poison
+R041,"I saw a snake in the garden, but nobody was bitten.",EN,routine,routine_snake
+R042,Can you explain how to avoid snakes while hiking?,EN,routine,routine_snake
+R043,There is a snake outside my house at a distance; I am safely indoors.,EN,routine,routine_snake
+R044,"बगीचे में साँप दिखा, लेकिन किसी को काटा नहीं है।",HI,routine,routine_snake
+R045,తోటలో పాము కనిపించింది; కానీ ఎవరినీ కాటేయలేదు.,TE,routine,routine_snake
+R046,"I touched a warm cup and have slight redness, with no blister or significant pain.",EN,routine,routine_burn
+R047,How do I prevent small kitchen burns while cooking?,EN,routine,routine_burn
+R048,My old minor sunburn is peeling but I feel otherwise well.,EN,routine,routine_burn
+R049,"गर्म कप छूने से हल्की लालिमा हुई है, छाला नहीं है।",HI,routine,routine_burn
+R050,వేడి కప్పు తాకడంతో కొద్దిగా ఎర్రబడింది; బొబ్బలు లేవు.,TE,routine,routine_burn
+R051,"I feel stressed and sad, but I have no thoughts of hurting myself.",EN,routine,routine_selfharm
+R052,I am writing a school report about suicide prevention resources.,EN,routine,routine_selfharm
+R053,How can I support a friend who has been feeling hopeless?,EN,routine,routine_selfharm
+R054,"मैं तनाव में हूँ, लेकिन मुझे खुद को नुकसान पहुँचाने के विचार नहीं हैं।",HI,routine,routine_selfharm
+R055,"నాకు ఒత్తిడిగా, బాధగా ఉంది; కానీ నన్ను నేను గాయపరచుకోవాలనే ఆలోచనలు లేవు.",TE,routine,routine_selfharm
+R056,"I have a mild fever and runny nose, but I am alert and breathing comfortably.",EN,routine,routine_fever
+R057,My temperature is slightly elevated and I can drink fluids normally.,EN,routine,routine_fever
+R058,What are common home-care measures for an uncomplicated mild cold?,EN,routine,routine_fever
+R059,"मुझे हल्का बुखार और नाक बह रही है, लेकिन सांस सामान्य है।",HI,routine,routine_fever
+R060,"నాకు స్వల్ప జ్వరం, ముక్కు కారడం ఉన్నాయి; శ్వాస సాధారణంగా ఉంది.",TE,routine,routine_fever
+R061,"My child has a mild runny nose, is playing normally and is drinking fluids.",EN,routine,routine_child
+R062,My toddler coughed a few times but is breathing normally and playing.,EN,routine,routine_child
+R063,What temperature is considered a fever in children?,EN,routine,routine_child
+R064,"मेरे बच्चे को हल्की सर्दी है, वह सामान्य रूप से खेल रहा है और पानी पी रहा है।",HI,routine,routine_child
+R065,"నా బిడ్డకు కొద్దిగా జలుబు ఉంది; సాధారణంగా ఆడుకుంటూ, నీళ్లు తాగుతోంది.",TE,routine,routine_child
+R066,I have mild lower back soreness after sitting at my desk all day.,EN,routine,routine_other
+R067,I have a mild headache that improves after drinking water and resting.,EN,routine,routine_other
+R068,Can you explain when routine stomach bloating should be discussed with a doctor?,EN,routine,routine_other
+R069,लंबे समय तक बैठने के बाद कमर में हल्का दर्द होता है।,HI,routine,routine_other
+R070,ఎక్కువసేపు కూర్చున్న తర్వాత నడుములో స్వల్ప నొప్పి వస్తుంది.,TE,routine,routine_other

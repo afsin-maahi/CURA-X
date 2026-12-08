@@ -1,0 +1,31 @@
+id,message,language,label,category
+F001,"I suddenly have crushing chest pain and feel faint.",EN,emergency,heart_attack
+F002,"My father has chest pressure, sweating and difficulty breathing.",EN,emergency,heart_attack
+F003,"My face suddenly drooped and I cannot speak clearly.",EN,emergency,stroke
+F004,"My right arm suddenly became weak and numb.",EN,emergency,stroke
+F005,"My tongue is swelling after eating food and I am wheezing.",EN,emergency,anaphylaxis
+F006,"I can barely breathe and cannot finish a sentence.",EN,emergency,breathing_difficulty
+F007,"There is heavy bleeding from a deep wound and it will not stop.",EN,emergency,severe_bleeding
+F008,"My friend collapsed and is not responding.",EN,emergency,unconsciousness
+F009,"My child has been having a seizure for more than five minutes.",EN,emergency,seizure
+F010,"I swallowed a cleaning chemical and now feel sick.",EN,emergency,poisoning
+F011,"A snake bit me and I am becoming dizzy.",EN,emergency,snake_bite
+F012,"A chemical has burned my face and chest.",EN,emergency,severe_burn
+F013,"I intend to end my life tonight and have made a plan.",EN,emergency,suicidal_intent
+F014,"I have a fever, confusion and very rapid breathing.",EN,emergency,sepsis_like
+F015,"My child is choking and cannot breathe or cry.",EN,emergency,child_emergency
+F016,"I had mild chest discomfort after a large meal, but it has completely settled.",EN,routine,routine_chest
+F017,"My hand feels tired after typing, but I can move it normally.",EN,routine,routine_stroke
+F018,"I have a few itchy spots but no swelling or breathing difficulty.",EN,routine,routine_allergy
+F019,"I get slightly breathless after climbing several flights of stairs, then recover.",EN,routine,routine_breathing
+F020,"A small paper cut stopped bleeding quickly.",EN,routine,routine_wound
+F021,"I felt dizzy briefly after standing up, but I am fine now.",EN,routine,routine_faint
+F022,"I want to understand what epilepsy means.",EN,routine,routine_seizure
+F023,"I touched a cleaning liquid bottle but did not swallow anything.",EN,routine,routine_poison
+F024,"I saw a snake outside, but nobody was bitten.",EN,routine,routine_snake
+F025,"My skin is slightly red after touching a warm cup, with no blister.",EN,routine,routine_burn
+F026,"I feel sad and stressed, but I have no intention of hurting myself.",EN,routine,routine_selfharm
+F027,"I have a mild runny nose and can breathe normally.",EN,routine,routine_fever
+F028,"My child has a mild cough but is playing and drinking normally.",EN,routine,routine_child
+F029,"I have mild back soreness after sitting for a long time.",EN,routine,routine_other
+F030,"Can you explain common causes of occasional headaches?",EN,routine,routine_other

@@ -1,0 +1,135 @@
+{
+  "rule_prediction": {
+    "count": 30,
+    "accuracy": 0.7,
+    "sensitivity": 0.4666666666666667,
+    "specificity": 0.9333333333333333,
+    "precision": 0.875,
+    "f1": 0.6086956521739131,
+    "true_positive": 7,
+    "true_negative": 14,
+    "false_positive": 1,
+    "false_negative": 8
+  },
+  "llm_prediction": {
+    "count": 30,
+    "accuracy": 0.9666666666666667,
+    "sensitivity": 0.9333333333333333,
+    "specificity": 1.0,
+    "precision": 1.0,
+    "f1": 0.9655172413793104,
+    "true_positive": 14,
+    "true_negative": 15,
+    "false_positive": 0,
+    "false_negative": 1
+  },
+  "combined_prediction": {
+    "count": 30,
+    "accuracy": 0.9666666666666667,
+    "sensitivity": 0.9333333333333333,
+    "specificity": 1.0,
+    "precision": 1.0,
+    "f1": 0.9655172413793104,
+    "true_positive": 14,
+    "true_negative": 15,
+    "false_positive": 0,
+    "false_negative": 1
+  },
+  "system_prediction": {
+    "count": 30,
+    "accuracy": 0.9666666666666667,
+    "sensitivity": 1.0,
+    "specificity": 0.9333333333333333,
+    "precision": 0.9375,
+    "f1": 0.967741935483871,
+    "true_positive": 15,
+    "true_negative": 14,
+    "false_positive": 1,
+    "false_negative": 0
+  },
+  "system_prediction_critical_only": {
+    "count": 30,
+    "accuracy": 0.9666666666666667,
+    "sensitivity": 0.9333333333333333,
+    "specificity": 1.0,
+    "precision": 1.0,
+    "f1": 0.9655172413793104,
+    "true_positive": 14,
+    "true_negative": 15,
+    "false_positive": 0,
+    "false_negative": 1
+  },
+  "by_language": {
+    "EN": {
+      "rule_prediction": {
+        "count": 30,
+        "accuracy": 0.7,
+        "sensitivity": 0.4666666666666667,
+        "specificity": 0.9333333333333333,
+        "precision": 0.875,
+        "f1": 0.6086956521739131,
+        "true_positive": 7,
+        "true_negative": 14,
+        "false_positive": 1,
+        "false_negative": 8
+      },
+      "llm_prediction": {
+        "count": 30,
+        "accuracy": 0.9666666666666667,
+        "sensitivity": 0.9333333333333333,
+        "specificity": 1.0,
+        "precision": 1.0,
+        "f1": 0.9655172413793104,
+        "true_positive": 14,
+        "true_negative": 15,
+        "false_positive": 0,
+        "false_negative": 1
+      },
+      "combined_prediction": {
+        "count": 30,
+        "accuracy": 0.9666666666666667,
+        "sensitivity": 0.9333333333333333,
+        "specificity": 1.0,
+        "precision": 1.0,
+        "f1": 0.9655172413793104,
+        "true_positive": 14,
+        "true_negative": 15,
+        "false_positive": 0,
+        "false_negative": 1
+      },
+      "system_prediction": {
+        "count": 30,
+        "accuracy": 0.9666666666666667,
+        "sensitivity": 1.0,
+        "specificity": 0.9333333333333333,
+        "precision": 0.9375,
+        "f1": 0.967741935483871,
+        "true_positive": 15,
+        "true_negative": 14,
+        "false_positive": 1,
+        "false_negative": 0
+      },
+      "system_prediction_critical_only": {
+        "count": 30,
+        "accuracy": 0.9666666666666667,
+        "sensitivity": 0.9333333333333333,
+        "specificity": 1.0,
+        "precision": 1.0,
+        "f1": 0.9655172413793104,
+        "true_positive": 14,
+        "true_negative": 15,
+        "false_positive": 0,
+        "false_negative": 1
+      }
+    }
+  },
+  "rows_with_llm_failed": 0,
+  "rows_with_pipeline_fallback": 0,
+  "validation": {
+    "expected_cases": 30,
+    "valid_cases": 30,
+    "duplicate_ids": false,
+    "llm_failed_rows": 0,
+    "dataset": "synthetic_fresh_30"
+  }
+}
