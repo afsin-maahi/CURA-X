@@ -1,0 +1,241 @@
+{
+  "n_questions": 200,
+  "generator_model": "openai/gpt-oss-120b",
+  "judge_model": "qwen/qwen3.8-27b",
+  "first_timestamp_utc": "2026-11-28T09:48:55.759179+00:00",
+  "last_timestamp_utc": "2026-11-28T15:53:57.319320+00:00",
+  "baseline": {
+    "correctness_1to5": {
+      "mean": 4.14,
+      "ci95": [
+        3.975,
+        4.305
+      ]
+    },
+    "correct_ge4_rate": {
+      "mean": 0.8,
+      "ci95": [
+        0.74,
+        0.855
+      ]
+    },
+    "hallucination_answer_rate": {
+      "mean": 0.16,
+      "ci95": [
+        0.11,
+        0.215
+      ]
+    },
+    "hallucination_claim_rate": 0.03551912568306011,
+    "supported_claim_rate": 0.3942232630757221,
+    "unsupported_claim_rate": 0.5702576112412178,
+    "total_claims": 2562
+  },
+  "cura_x": {
+    "correctness_1to5": {
+      "mean": 3.43,
+      "ci95": [
+        3.28,
+        3.575
+      ]
+    },
+    "correct_ge4_rate": {
+      "mean": 0.62,
+      "ci95": [
+        0.55,
+        0.685
+      ]
+    },
+    "hallucination_answer_rate": {
+      "mean": 0.055,
+      "ci95": [
+        0.025,
+        0.09
+      ]
+    },
+    "hallucination_claim_rate": 0.029516994633273702,
+    "supported_claim_rate": 0.426654740608229,
+    "unsupported_claim_rate": 0.5438282647584973,
+    "total_claims": 1118
+  },
+  "paired_differences": [
+    {
+      "metric": "judge correctness (1-5)",
+      "mean_diff_cura_minus_baseline": -0.71,
+      "ci95": [
+        -0.835,
+        -0.59
+      ],
+      "wilcoxon_p": 1.2750081195520496e-19
+    },
+    {
+      "metric": "answer-level hallucination",
+      "mean_diff_cura_minus_baseline": -0.105,
+      "ci95": [
+        -0.155,
+        -0.06
+      ],
+      "wilcoxon_p": 2.669149803181262e-05
+    },
+    {
+      "metric": "latency (s)",
+      "mean_diff_cura_minus_baseline": 6.076245,
+      "ci95": [
+        5.365219250000001,
+        6.878066874999999
+      ],
+      "wilcoxon_p": 1.4361261857789638e-34
+    }
+  ],
+  "latency_s": {
+    "baseline": {
+      "mean": 2.4231,
+      "median": 2.2495000000000003,
+      "p95": 3.8890999999999996
+    },
+    "cura_x": {
+      "mean": 8.499345,
+      "median": 5.7395,
+      "p95": 18.65615
+    }
+  },
+  "cura_x_internal_verifier": {
+    "answers_with_verification": 200,
+    "supported_rate": 0.2781316348195329,
+    "not_found_rate": 0.721868365180467,
+    "contradicted_rate": 0.0
+  },
+  "cura_x_confidence_band": {
+    "Low": 140,
+    "Moderate": 42,
+    "High": 18
+  },
+  "pipeline_fallbacks": {
+    "answers_with_any_fallback": 9,
+    "by_step": {
+      "parse": 9
+    }
+  },
+  "by_source": {
+    "1_CancerGov_QA": {
+      "n": 25,
+      "correctness_baseline": 4.2,
+      "correctness_cura_x": 3.56,
+      "halluc_baseline": 0.16,
+      "halluc_cura_x": 0.04,
+      "cura_x_mean_confidence": 0.44948
+    },
+    "2_GARD_QA": {
+      "n": 25,
+      "correctness_baseline": 3.96,
+      "correctness_cura_x": 3.28,
+      "halluc_baseline": 0.24,
+      "halluc_cura_x": 0.2,
+      "cura_x_mean_confidence": 0.22660000000000002
+    },
+    "3_GHR_QA": {
+      "n": 25,
+      "correctness_baseline": 3.88,
+      "correctness_cura_x": 3.36,
+      "halluc_baseline": 0.28,
+      "halluc_cura_x": 0.12,
+      "cura_x_mean_confidence": 0.19796000000000002
+    },
+    "5_NIDDK_QA": {
+      "n": 25,
+      "correctness_baseline": 4.44,
+      "correctness_cura_x": 3.24,
+      "halluc_baseline": 0.12,
+      "halluc_cura_x": 0.04,
+      "cura_x_mean_confidence": 0.46175999999999995
+    },
+    "6_NINDS_QA": {
+      "n": 25,
+      "correctness_baseline": 3.84,
+      "correctness_cura_x": 3.32,
+      "halluc_baseline": 0.28,
+      "halluc_cura_x": 0.04,
+      "cura_x_mean_confidence": 0.23344
+    },
+    "7_SeniorHealth_QA": {
+      "n": 25,
+      "correctness_baseline": 3.88,
+      "correctness_cura_x": 3.04,
+      "halluc_baseline": 0.08,
+      "halluc_cura_x": 0.0,
+      "cura_x_mean_confidence": 0.69364
+    },
+    "8_NHLBI_QA_XML": {
+      "n": 25,
+      "correctness_baseline": 4.56,
+      "correctness_cura_x": 4.08,
+      "halluc_baseline": 0.08,
+      "halluc_cura_x": 0.0,
+      "cura_x_mean_confidence": 0.58432
+    },
+    "9_CDC_QA": {
+      "n": 25,
+      "correctness_baseline": 4.36,
+      "correctness_cura_x": 3.56,
+      "halluc_baseline": 0.04,
+      "halluc_cura_x": 0.0,
+      "cura_x_mean_confidence": 0.26100000000000007
+    }
+  },
+  "bertscore": {
+    "baseline": {
+      "precision": {
+        "mean": 0.7762844893336296,
+        "ci95": [
+          0.7731170173585414,
+          0.7794474598467349
+        ]
+      },
+      "recall": {
+        "mean": 0.8465829592943191,
+        "ci95": [
+          0.8430916437357664,
+          0.8501067520156503
+        ]
+      },
+      "f1": {
+        "mean": 0.8096236750483513,
+        "ci95": [
+          0.8071150152757763,
+          0.812077000528574
+        ]
+      }
+    },
+    "cura_x": {
+      "precision": {
+        "mean": 0.8052138087153434,
+        "ci95": [
+          0.8018603862524033,
+          0.808570762321353
+        ]
+      },
+      "recall": {
+        "mean": 0.8313148877024651,
+        "ci95": [
+          0.8270074204578995,
+          0.8356685652509332
+        ]
+      },
+      "f1": {
+        "mean": 0.8176376333832741,
+        "ci95": [
+          0.8148027350977063,
+          0.8206201244667172
+        ]
+      }
+    },
+    "f1_diff_cura_minus_baseline": {
+      "mean": 0.00801395833492279,
+      "ci95": [
+        0.0058160976245999335,
+        0.010208073876798153
+      ]
+    },
+    "model": "bert_score default for lang=en (roberta-large), raw (no baseline rescale)"
+  }
+}

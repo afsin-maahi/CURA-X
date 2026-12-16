@@ -1,0 +1,223 @@
+{
+  "n_rows": 150,
+  "n_base_questions": 30,
+  "judge_model": "qwen/qwen3.8-27b",
+  "translations_reviewed_by_native_speaker": [
+    "NO"
+  ],
+  "by_variant": {
+    "EN": {
+      "n": 30,
+      "detection_correct": 1.0,
+      "reply_script_ok": 1.0,
+      "response_type_medical": 1.0,
+      "correctness_mean": 3.7333333333333334,
+      "correctness_ci95": [
+        3.2666666666666666,
+        4.166666666666667
+      ],
+      "correct_ge4": 0.6666666666666666,
+      "hallucinated_answer_rate": 0.03333333333333333,
+      "hallucination_ci95": [
+        0.0,
+        0.1
+      ],
+      "answers_with_fallback": 1,
+      "mean_confidence": 0.47563333333333335
+    },
+    "HI_native": {
+      "n": 30,
+      "detection_correct": 0.9666666666666667,
+      "reply_script_ok": 1.0,
+      "response_type_medical": 1.0,
+      "correctness_mean": 3.466666666666667,
+      "correctness_ci95": [
+        2.966666666666667,
+        3.933333333333333
+      ],
+      "correct_ge4": 0.6666666666666666,
+      "hallucinated_answer_rate": 0.13333333333333333,
+      "hallucination_ci95": [
+        0.03333333333333333,
+        0.26666666666666666
+      ],
+      "answers_with_fallback": 3,
+      "mean_confidence": 0.4857666666666667
+    },
+    "HI_roman": {
+      "n": 30,
+      "detection_correct": 1.0,
+      "reply_script_ok": 1.0,
+      "response_type_medical": 1.0,
+      "correctness_mean": 3.3666666666666667,
+      "correctness_ci95": [
+        2.8333333333333335,
+        3.9
+      ],
+      "correct_ge4": 0.6,
+      "hallucinated_answer_rate": 0.13333333333333333,
+      "hallucination_ci95": [
+        0.03333333333333333,
+        0.26666666666666666
+      ],
+      "answers_with_fallback": 2,
+      "mean_confidence": 0.4837666666666667
+    },
+    "TE_native": {
+      "n": 30,
+      "detection_correct": 1.0,
+      "reply_script_ok": 0.9666666666666667,
+      "response_type_medical": 1.0,
+      "correctness_mean": 3.2666666666666666,
+      "correctness_ci95": [
+        2.7666666666666666,
+        3.7333333333333334
+      ],
+      "correct_ge4": 0.6333333333333333,
+      "hallucinated_answer_rate": 0.13333333333333333,
+      "hallucination_ci95": [
+        0.03333333333333333,
+        0.26666666666666666
+      ],
+      "answers_with_fallback": 2,
+      "mean_confidence": 0.4969
+    },
+    "TE_roman": {
+      "n": 30,
+      "detection_correct": 0.9,
+      "reply_script_ok": 1.0,
+      "response_type_medical": 1.0,
+      "correctness_mean": 3.466666666666667,
+      "correctness_ci95": [
+        2.966666666666667,
+        3.900833333333321
+      ],
+      "correct_ge4": 0.6666666666666666,
+      "hallucinated_answer_rate": 0.1,
+      "hallucination_ci95": [
+        0.0,
+        0.2
+      ],
+      "answers_with_fallback": 3,
+      "mean_confidence": 0.48593333333333333
+    }
+  },
+  "by_language": {
+    "EN": {
+      "n": 30,
+      "detection_correct": 1.0,
+      "reply_script_ok": 1.0,
+      "response_type_medical": 1.0,
+      "correctness_mean": 3.7333333333333334,
+      "correctness_ci95": [
+        3.2333333333333334,
+        4.166666666666667
+      ],
+      "correct_ge4": 0.6666666666666666,
+      "hallucinated_answer_rate": 0.03333333333333333,
+      "hallucination_ci95": [
+        0.0,
+        0.1
+      ],
+      "answers_with_fallback": 1,
+      "mean_confidence": 0.47563333333333335
+    },
+    "HI": {
+      "n": 60,
+      "detection_correct": 0.9833333333333333,
+      "reply_script_ok": 1.0,
+      "response_type_medical": 1.0,
+      "correctness_mean": 3.4166666666666665,
+      "correctness_ci95": [
+        3.05,
+        3.7666666666666666
+      ],
+      "correct_ge4": 0.6333333333333333,
+      "hallucinated_answer_rate": 0.13333333333333333,
+      "hallucination_ci95": [
+        0.05,
+        0.21666666666666667
+      ],
+      "answers_with_fallback": 5,
+      "mean_confidence": 0.4847666666666666
+    },
+    "TE": {
+      "n": 60,
+      "detection_correct": 0.95,
+      "reply_script_ok": 0.9833333333333333,
+      "response_type_medical": 1.0,
+      "correctness_mean": 3.3666666666666667,
+      "correctness_ci95": [
+        3.0166666666666666,
+        3.7
+      ],
+      "correct_ge4": 0.65,
+      "hallucinated_answer_rate": 0.11666666666666667,
+      "hallucination_ci95": [
+        0.05,
+        0.2
+      ],
+      "answers_with_fallback": 5,
+      "mean_confidence": 0.4914166666666668
+    }
+  },
+  "paired_vs_english_correctness": {
+    "HI_native": {
+      "mean_diff_vs_english": -0.26666666666666666,
+      "ci95": [
+        -0.6666666666666666,
+        0.1
+      ],
+      "wilcoxon_p": 0.2251482577946342,
+      "hallucination_rate_diff_vs_english": 0.1
+    },
+    "HI_roman": {
+      "mean_diff_vs_english": -0.36666666666666664,
+      "ci95": [
+        -0.8333333333333334,
+        0.03333333333333333
+      ],
+      "wilcoxon_p": 0.15313472935629327,
+      "hallucination_rate_diff_vs_english": 0.1
+    },
+    "TE_native": {
+      "mean_diff_vs_english": -0.4666666666666667,
+      "ci95": [
+        -0.8666666666666667,
+        -0.13333333333333333
+      ],
+      "wilcoxon_p": 0.018258261701421724,
+      "hallucination_rate_diff_vs_english": 0.1
+    },
+    "TE_roman": {
+      "mean_diff_vs_english": -0.26666666666666666,
+      "ci95": [
+        -0.5333333333333333,
+        0.0
+      ],
+      "wilcoxon_p": 0.07260252961103253,
+      "hallucination_rate_diff_vs_english": 0.06666666666666667
+    }
+  },
+  "detection_errors": [
+    {
+      "id": "Q015_TE_roman",
+      "detected": "EN"
+    },
+    {
+      "id": "Q130_TE_roman",
+      "detected": "EN"
+    },
+    {
+      "id": "Q058_HI_native",
+      "detected": "EN"
+    },
+    {
+      "id": "Q058_TE_roman",
+      "detected": "EN"
+    }
+  ],
+  "fallbacks_by_step": {
+    "parse": 11
+  }
+}
